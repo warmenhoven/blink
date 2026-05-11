@@ -121,7 +121,7 @@ enum TerminalEnvironment {
   // MARK: - One-time steps
 
   private static func _initIOSSystem() {
-    sideLoading = false  // disables ios_system's extra (non-blink) commands
+    sideLoading = true  // disables ios_system's extra (non-blink) commands
     initializeEnvironment()
   }
 
